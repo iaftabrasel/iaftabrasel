@@ -1,49 +1,74 @@
 <div align="center">
 
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0d1b2a,100:090d16&height=140§ion=header&text=AFTAB%20AHMMED%20RASEL&fontSize=34&fontColor=e6edf3&fontAlignY=52&desc=AI-Assisted%20Full%20Stack%20Developer%20%C2%B7%20CSE&descAlignY=76&descColor=58a6ff&descSize=14](https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0d1b2a,100:090d16&height=140§ion=header&text=AFTAB%20AHMMED%20RASEL&fontSize=34&fontColor=e6edf3&fontAlignY=52&desc=AI-Assisted%20Full%20Stack%20Developer%20%C2%B7%20CSE&descAlignY=76&descColor=58a6ff&descSize=14)" alt="Aftab Ahmmed Rasel" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=200&section=header&text=Aftab%20Rasel&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=code%20%E2%80%A2%20create%20%E2%80%A2%20ship&descAlignY=58&animation=fadeIn" width="100%" alt="Aftab Rasel" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=520&lines=AI-Assisted+Full+Stack+Developer;CSE+Student+%E2%80%A2+6th+Semester;Turning+ideas+into+interfaces" alt="AI-Assisted Full Stack Developer, CSE 6th semester student" />
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=iaftabrasel&label=profile+views&color=3B82F6&style=flat-square" alt="Profile views" />
 
 </div>
 
-<br/>
+<br />
 
-<pre>
-$ whoami
-> Aftab Ahmmed Rasel  (@iaftabrasel)
-> AI-Assisted Full Stack Developer · CSE
-> Crafting calm, fast, high-craft interfaces with code & AI.
-</pre>
+```ts
+// about-me.ts
+const aftab = {
+  role: "AI-Assisted Full Stack Developer",
+  education: "CSE 6th Semester",
+  stack: ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
+  workflow: ["think", "prompt", "review", "ship"],
+  currentFocus: "building real projects and learning every day",
+} as const;
+```
 
-<br/>
+<br />
 
-### Stack
-`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React` · `Tailwind CSS`
+<div align="center">
 
-<br/>
+<code>~/what-i-do</code>
 
-### Selected Work
-> *Slots reserved — uncomment to publish.*
+<br /><br />
 
-<!--
-| Project | Notes | Link |
-| :--- | :--- | :--- |
-| **Project Title** | One-line summary | [Repo](https://github.com/iaftabrasel/REPO_NAME) |
--->
+| 🎨 Interface | ⚡ Logic | 🤖 AI Workflow |
+| :---: | :---: | :---: |
+| Responsive, clean UI | Type-safe JavaScript apps | Faster building, careful review |
 
-<br/>
+<br />
 
-### Pulse
-<p align="left">
-  <img src="[https://github-readme-stats.vercel.app/api?username=iaftabrasel&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff&show_icons=true&count_private=true](https://github-readme-stats.vercel.app/api?username=iaftabrasel&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff&show_icons=true&count_private=true)" height="145" alt="GitHub Stats" />
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iaftabrasel&layout=compact&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=iaftabrasel&layout=compact&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&langs_count=6)" height="145" alt="Languages" />
-</p>
+<code>~/stack</code>
 
-<br/>
+<br /><br />
 
-### Links
-<p align="left">
-  <a href="LINKEDIN_URL"><img src="[https://cdn.simpleicons.org/linkedin/58a6ff](https://cdn.simpleicons.org/linkedin/58a6ff)" width="24" height="24" alt="LinkedIn" /></a>
-     
-  <a href="https://www.facebook.com/iafftab"><img src="[https://cdn.simpleicons.org/facebook/58a6ff](https://cdn.simpleicons.org/facebook/58a6ff)" width="24" height="24" alt="Facebook" /></a>
-     
-  <a href="https://www.instagram.com/aftaba.hmmad/?hl=en"><img src="[https://cdn.simpleicons.org/instagram/58a6ff](https://cdn.simpleicons.org/instagram/58a6ff)" width="24" height="24" alt="Instagram" /></a>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" height="52" alt="HTML, CSS, JavaScript, TypeScript, React" />
+
+<br /><br />
+
+<code>~/activity</code>
+
+<br /><br />
+
+<img src="https://streak-stats.demolab.com?user=iaftabrasel&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak" />
+
+<br /><br />
+
+<code>~/connect</code>
+
+<br /><br />
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
+&nbsp;
+<a href="v"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" alt="Facebook" /></a>
+&nbsp;
+<a href="https://www.instagram.com/aftaba.hmmad/?hl=en"><img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" /></a>
+&nbsp;
+<a href="mailto:iaftabrasel@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="40" alt="Email" /></a>
+
+<br /><br />
+
+<sub><code>// thanks for visiting. let's build something together.</code></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=100&section=footer" width="100%" alt="" />
+
+</div>
