@@ -1,58 +1,49 @@
 <div align="center">
-  <h1>Hi there, I'm Aftab Ahmmed Rasel </h1>
-  <p><b>AI-Assisted Full Stack Developer</b></p>
-  <p>Building clean, modern web experiences with code & AI.</p>
+
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0d1b2a,100:090d16&height=140§ion=header&text=AFTAB%20AHMMED%20RASEL&fontSize=34&fontColor=e6edf3&fontAlignY=52&desc=AI-Assisted%20Full%20Stack%20Developer%20%C2%B7%20CSE&descAlignY=76&descColor=58a6ff&descSize=14](https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0d1b2a,100:090d16&height=140§ion=header&text=AFTAB%20AHMMED%20RASEL&fontSize=34&fontColor=e6edf3&fontAlignY=52&desc=AI-Assisted%20Full%20Stack%20Developer%20%C2%B7%20CSE&descAlignY=76&descColor=58a6ff&descSize=14)" alt="Aftab Ahmmed Rasel" />
+
 </div>
 
 <br/>
 
-### About Me
-- **Role:** AI-Assisted Full Stack Developer
-- **Education:** Computer Science & Engineering (CSE)
-- **Focus:** Web Development, and exploring modern AI tools & workflows.
+<pre>
+$ whoami
+> Aftab Ahmmed Rasel  (@iaftabrasel)
+> AI-Assisted Full Stack Developer · CSE
+> Crafting calm, fast, high-craft interfaces with code & AI.
+</pre>
 
 <br/>
 
-### Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-</p>
+### Stack
+`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React` · `Tailwind CSS`
 
 <br/>
 
-### Featured Projects
-Projects coming soon — 
+### Selected Work
+> *Slots reserved — uncomment to publish.*
 
 <!--
-- **[Project Name](https://github.com/iaftabrasel/repo-name)** — Short description of what it does.
-- **[Another Project](https://github.com/iaftabrasel/repo-name)** — Short description of what it does.
+| Project | Notes | Link |
+| :--- | :--- | :--- |
+| **Project Title** | One-line summary | [Repo](https://github.com/iaftabrasel/REPO_NAME) |
 -->
 
 <br/>
 
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iaftabrasel&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Aftab's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iaftabrasel&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="150" />
+### Pulse
+<p align="left">
+  <img src="[https://github-readme-stats.vercel.app/api?username=iaftabrasel&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff&show_icons=true&count_private=true](https://github-readme-stats.vercel.app/api?username=iaftabrasel&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff&show_icons=true&count_private=true)" height="145" alt="GitHub Stats" />
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iaftabrasel&layout=compact&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=iaftabrasel&layout=compact&hide_title=true&hide_border=true&bg_color=0d1117&text_color=8b949e&langs_count=6)" height="145" alt="Languages" />
 </p>
 
 <br/>
 
-### Connect with Me
-
+### Links
 <p align="left">
-  <a href="YOUR_LINKEDIN_LINK_HERE" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
-  </a>
-  <a href="YOUR_FACEBOOK_LINK_HERE" target="_blank">
-    <img src="https://www.facebook.com/iafftab" alt="Facebook" />
-  </a>
-  <a href="YOUR_INSTAGRAM_LINK_HERE" target="_blank">
-    <img src="https://www.instagram.com/aftaba.hmmad/?hl=en" alt="Instagram" />
-  </a>
+  <a href="LINKEDIN_URL"><img src="[https://cdn.simpleicons.org/linkedin/58a6ff](https://cdn.simpleicons.org/linkedin/58a6ff)" width="24" height="24" alt="LinkedIn" /></a>
+     
+  <a href="https://www.facebook.com/iafftab"><img src="[https://cdn.simpleicons.org/facebook/58a6ff](https://cdn.simpleicons.org/facebook/58a6ff)" width="24" height="24" alt="Facebook" /></a>
+     
+  <a href="https://www.instagram.com/aftaba.hmmad/?hl=en"><img src="[https://cdn.simpleicons.org/instagram/58a6ff](https://cdn.simpleicons.org/instagram/58a6ff)" width="24" height="24" alt="Instagram" /></a>
 </p>
