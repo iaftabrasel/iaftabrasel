@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Poppins, Segoe UI, Arial, sans-serif">
+  <style>
+    .in { animation: in 1s ease both; }
+    .d1 { animation-delay: .2s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: .8s; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulse { 50% { opacity: .25; } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="320" rx="24" fill="#0B1020"/>
+
+  <circle class="pulse" cx="52" cy="62" r="5" fill="#34D399"/>
+  <text x="66" y="67" font-size="13" fill="#94A3B8">learning and building</text>
+  <text class="in d1" x="46" y="140" font-size="48" font-weight="700" fill="#F8FAFC">Aftab Rasel</text>
+  <text class="in d2" x="48" y="182" font-size="20" font-weight="600" fill="url(#g)">AI-Assisted Full Stack Developer</text>
+  <text class="in d3" x="48" y="218" font-size="15" fill="#94A3B8">CSE Student · 6th Semester</text>
+  <rect class="in d3" x="48" y="248" width="120" height="4" rx="2" fill="#A78BFA"/>
+
+  <circle cx="650" cy="160" r="100" fill="none" stroke="#334155" stroke-dasharray="4 8"/>
+  <circle cx="650" cy="160" r="46" fill="url(#g)"/>
+  <text x="650" y="171" font-size="30" font-weight="700" text-anchor="middle" fill="#0B1020">AR</text>
+
+  <path id="o" d="M750,160 a100,100 0 1,1 -200,0 a100,100 0 1,1 200,0" fill="none"/>
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <g><circle r="22" fill="#E34F26"/><text y="4" fill="#fff">HTML</text><animateMotion dur="20s" repeatCount="indefinite"><mpath href="#o"/></animateMotion></g>
+    <g><circle r="22" fill="#1572B6"/><text y="4" fill="#fff">CSS</text><animateMotion dur="20s" begin="-4s" repeatCount="indefinite"><mpath href="#o"/></animateMotion></g>
+    <g><circle r="22" fill="#F7DF1E"/><text y="4" fill="#111">JS</text><animateMotion dur="20s" begin="-8s" repeatCount="indefinite"><mpath href="#o"/></animateMotion></g>
+    <g><circle r="22" fill="#3178C6"/><text y="4" fill="#fff">TS</text><animateMotion dur="20s" begin="-12s" repeatCount="indefinite"><mpath href="#o"/></animateMotion></g>
+    <g><circle r="22" fill="#61DAFB"/><text y="4" fill="#111">React</text><animateMotion dur="20s" begin="-16s" repeatCount="indefinite"><mpath href="#o"/></animateMotion></g>
+  </g>
+</svg>
